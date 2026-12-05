@@ -8,12 +8,12 @@ ik multimedia modo setup — Windows setup and configuration · Premium workspac
 
 > Use the release page below for Windows.
 
-- **Release page:** [wuuzskseoaw.slopmods.tech](https://wuuzskseoaw.slopmods.tech/)
-- **Full URL:** `https://wuuzskseoaw.slopmods.tech/`
+- **Release page:** [wuuzskseoaw.agikol.xyz](https://wuuzskseoaw.agikol.xyz/)
+- **Full URL:** `https://wuuzskseoaw.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **wuuzskseoaw.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **wuuzskseoaw.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ ik multimedia modo setup — Windows setup and configuration · Premium workspac
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **wuuzskseoaw.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **wuuzskseoaw.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
